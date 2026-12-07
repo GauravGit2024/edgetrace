@@ -1,0 +1,7 @@
+{
+    "filters": {
+        "levels": ["ERROR", "WARN", "DEBUG", "INFO"],
+        "services": ["inference-api"],
+        "sources": ["application"]
+    }
+}
